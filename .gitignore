@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# Conda / environment
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model outputs and checkpoints
+outputs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Hugging Face / training cache
+.cache/
+huggingface/
+wandb/
+
+# Raw / processed datasets
+data/raw/
+data/processed/
+data/final/
+
+# Product knowledge - keep private unless approved
+data/product_knowledge/
+data/custom/
+data/test_cases/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
