@@ -1,4 +1,4 @@
-# MDS GPT - Network Pre-Sales Assistant
+# Network Pre-Sales Assistant
 
 MDS GPT is a prototype AI assistant designed to support networking Pre-Sales activities.  
 The project combines a fine-tuned small language model with a local Cisco product knowledge base to generate structured Pre-Sales recommendation reports.
